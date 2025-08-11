@@ -1,0 +1,15 @@
+rg_name                  = "potato_rg"
+rg_location              = "West US"
+storage_name             = "potatostg312"
+account_tier             = "Standard"
+account_replication_type = "LRS"
+vnet_name                = "potato_vnet"
+address_space            = ["10.0.0.0/16"]
+subnet_name              = "potato_subnet"
+address_prefixes          = ["10.0.1.0/24"]
+public_ip                = "potato_pip"
+allocation_method        = "Static"
+sku                      = "Standard"
+network_ic               = "potato_nic"
+ipconfiguration_name     = "potato_config"
+virtualmachine_name      = "potato_virtual"
